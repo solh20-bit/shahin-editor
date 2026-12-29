@@ -1,0 +1,62 @@
+{
+  "catalogVersion": "1.1.0",
+  "updatedAt": "2026-12-29",
+  "templates": [
+    {
+      "template_id": "remote_news_flash_01",
+      "name": "خبر عاجل — شريط متحرك",
+      "category": "وثائقي / أخبار",
+      "aspect": "9:16",
+      "filter": "contrast(1.18) saturate(0.95)",
+      "motion": "zoom_in",
+      "transition": "wipe_rtl",
+      "font": "Cairo",
+      "captionColor": "#FFFFFF",
+      "accentColor": "#EF4444",
+      "captionText": "تفاصيل جديدة تكشف القصة الكاملة",
+      "slots": 4
+    },
+    {
+      "template_id": "remote_ramadan_warm_01",
+      "name": "نفحات هادئة — ذهبي دافئ",
+      "category": "إسلامي بدون موسيقى",
+      "aspect": "9:16",
+      "filter": "sepia(0.18) brightness(0.94) contrast(1.08)",
+      "motion": "pan_right",
+      "transition": "fade",
+      "font": "Amiri",
+      "captionColor": "#FDE68A",
+      "accentColor": "#10B981",
+      "captionText": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "slots": 3
+    },
+    {
+      "template_id": "remote_football_hype_01",
+      "name": "ملخص كورة — إيقاع سريع",
+      "category": "رياضة",
+      "aspect": "9:16",
+      "filter": "contrast(1.24) saturate(1.35)",
+      "motion": "shake",
+      "transition": "flash",
+      "font": "Cairo",
+      "captionColor": "#FACC15",
+      "accentColor": "#3B82F6",
+      "captionText": "هدف عالمي في الدقيقة الأخيرة!",
+      "slots": 4
+    },
+    {
+      "template_id": "remote_minimal_quote_01",
+      "name": "اقتباس بسيط — أسلوب هادئ",
+      "category": "محتوى قصير",
+      "aspect": "4:5",
+      "filter": "contrast(1.08) saturate(0.85)",
+      "motion": "zoom_out",
+      "transition": "fade",
+      "font": "Tajawal",
+      "captionColor": "#E2E8F0",
+      "accentColor": "#6366F1",
+      "captionText": "الفكرة القوية تكفيها 15 ثانية",
+      "slots": 2
+    }
+  ]
+}
